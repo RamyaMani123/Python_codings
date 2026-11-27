@@ -1,0 +1,15 @@
+# Python and Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets: never commit API keys
+.env
+*.key.json
+
+# Files the programs create when you run them
+output/
+
+# Mac
+.DS_Store
