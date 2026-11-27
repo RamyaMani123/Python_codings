@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python programming
 
 Course material for **Python for Data Analysts**: code-alongs, labs and data for every week and day.
@@ -50,3 +51,6 @@ Every week has a folder and every day a subfolder. Inside, files are numbered in
 - `bonus_...` and `..._HOMEWORK`: extra practice at home
 
 Data files (`.csv`) are next to the notebook that uses them. Solutions are shared after the labs.
+=======
+# Python_codings
+>>>>>>> 111236f103dd5a43a2c0f58bf55b3b7e4ad8fcc4
